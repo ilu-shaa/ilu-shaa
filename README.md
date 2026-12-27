@@ -1,16 +1,25 @@
-## Hi there 👋
+# Iluha Trofimov / Илья Трофимов
 
-<!--
-**ilu-shaa/ilu-shaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer · Python · Machine Learning · Backend**
 
-Here are some ideas to get you started:
+I'm a developer from the Southern Urals, programming since 2019. I work with Python, machine learning, deep learning, AI and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## S.O.T.A. Labs
+
+I'm building S.O.T.A. Labs as a home for learning, projects and experiments. The honeycomb brings six directions together:
+
+| Direction | Focus |
+| :--- | :--- |
+| 🟡 **LINDEN** | Learning & Fundamentals |
+| 🟡 **ACACIA** | Engineering & Projects |
+| 🟡 **MANUKA** | Research & Experiments |
+| 🟡 **CLOVER** | Competitions & Hackathons |
+| 🟡 **FOREST** | Open Source & Tools |
+| 🟡 **ORANGE** | Articles & Media |
+
+## Featured project
+
+**[FireSpotter](https://github.com/ilu-shaa/FireSpotter)** — a hybrid fire and smoke detection system using EfficientNet and YOLOv5, optimized for CPU and real-time use.
+
+---
+[Explore my repositories](https://github.com/ilu-shaa?tab=repositories)
