@@ -1,15 +1,3 @@
-# Ilya Trofimov
+<p align="center"><a href="https://github.com/SOTA-Labs-Works"><img width="100%" src="https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/honeycomb.svg" alt="S.O.T.A. Labs — Building intelligence, cell by cell. MANUKA · ACACIA · CLOVER · LINDEN · FOREST · ORANGE" /></a><br /><a href="https://github.com/ilu-shaa/FireSpotter"><img width="100%" src="https://raw.githubusercontent.com/SOTA-Labs-Works/.github/main/profile/ilya-focus.svg" alt="Ilya Trofimov, AI Engineering at ITMO University. Current interests include efficient computer vision, TinyML, LLM reasoning and AI infrastructure." /></a></p>
 
-I study AI Engineering at ITMO University. I’m interested in what happens when a model has to run on a small device with limited memory and compute.
-
-### [FireSpotter](https://github.com/ilu-shaa/FireSpotter) · Computer vision
-
-Does every video frame need a full object detector? In FireSpotter, EfficientNet-B0 screens frames first. YOLOv5 then looks for fire and smoke in the frames that pass the filter.
-
-[Read the inference code](https://github.com/ilu-shaa/FireSpotter/blob/main/hybrid_inference.py) · [Browse my repositories](https://github.com/ilu-shaa?tab=repositories)
-
----
-
-### ⬡ [S.O.T.A. Labs](https://github.com/SOTA-Labs-Works)
-
-I use S.O.T.A. Labs to organize my engineering projects, experiments and technical notes. [Explore the six tracks →](https://github.com/SOTA-Labs-Works#tracks)
+<p align="center"><a href="https://github.com/ilu-shaa/FireSpotter"><b>FireSpotter</b></a> &nbsp; · &nbsp; <a href="https://github.com/ilu-shaa/FireSpotter/blob/main/hybrid_inference.py">Inference code</a> &nbsp; · &nbsp; <a href="https://github.com/SOTA-Labs-Works#tracks">S.O.T.A. Labs</a> &nbsp; · &nbsp; <a href="https://github.com/ilu-shaa?tab=repositories">All repositories</a></p>
